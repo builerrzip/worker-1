@@ -1,0 +1,18 @@
+{
+  "type": "html",
+  "engine": "native",
+  "mode": "release",
+  "appName": "tes",
+  "pkg": "com.apkbuilder.tes",
+  "versionName": "1.0.0",
+  "versionCode": "1",
+  "url": "",
+  "watermark": false,
+  "orientation": "auto",
+  "fullscreen": false,
+  "icon": true,
+  "renameApp": false,
+  "permissions": [
+    "ACCESS_NETWORK_STATE"
+  ]
+}
